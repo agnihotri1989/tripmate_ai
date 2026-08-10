@@ -1,0 +1,26 @@
+# Core LLM Framework
+langgraph>=1.2.0
+langgraph-checkpoint>=4.0.0
+langgraph-checkpoint-postgres>=2.0.0
+langgraph-prebuilt>=0.1.0
+langgraph-sdk>=0.1.0
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-groq>=0.1.0
+
+# PostgreSQL Support
+langchain-postgres>=0.0.17
+psycopg[binary]>=3.1.0
+
+# Additional Dependencies
+tavily-python>=0.7.27
+airportsdata>=5.0.0
+pycountry>=24.1.0
+
+# Web Framework
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Utilities
+jinja2>=3.1.0
+python-dotenv>=1.0.0    

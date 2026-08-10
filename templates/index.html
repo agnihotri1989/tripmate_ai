@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate AI - Travel Planner</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <!-- Markdown library -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>✈️ TripMate AI</h1>
+        <p>Your Multi-Agent AI Travel Planner</p>
+        
+        <div class="input-section">
+            <textarea id="userInput" placeholder="E.g., Plan a 5-day trip to Dubai from Delhi under $1000..."></textarea>
+            <button id="generateBtn" onclick="generatePlan()">Generate Trip Plan</button>
+        </div>
+
+        <div id="loader" class="hidden">🤖 AI Agents are crafting your perfect itinerary... (This takes 10-20 seconds)</div>
+        
+        <div id="resultSection" class="hidden">
+            <div id="planContent"></div>
+            <button id="downloadBtn" onclick="window.print()">Download PDF</button>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
